@@ -1,1 +1,1 @@
-"# Plant-Disease-Detector" 
+Plant Cure AI
